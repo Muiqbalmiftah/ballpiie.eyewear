@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ballpiie eyewear - Landing Page</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #ffffff 0%, #e9ecef 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+        .navbar-sticky {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background-color: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+        }
+        .floating-wa {
+            position: fixed;
+            bottom: 18px;
+            right: 18px;
+            z-index: 60;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity .6s ease, transform .6s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .accent-text {
+            color: #6c757d;
+        }
+        .btn-primary {
+            background-color: #6c757d;
+            color: #fff;
+            border-radius: 8px;
+            padding: 12px 24px;
+            font-weight: 500;
+            display: inline-block;
+            transition: background-color .25s ease, transform .15s ease;
+        }
+        .btn-primary:hover {
+            background-color: #5a6268;
+            transform: translateY(-1px);
+        }
+        .btn-secondary {
+            background-color: #ffffff;
+            color: #6c757d;
+            border-radius: 8px;
+            padding: 12px 24px;
+            font-weight: 500;
+            border: 2px solid #6c757d;
+            display: inline-block;
+            transition: background-color .25s ease, color .25s ease, transform .15s ease;
+        }
+        .btn-secondary:hover {
+            background-color: #6c757d;
+            color: #ffffff;
+            transform: translateY(-1px);
+        }
+        @media (max-width: 768px) {
+            .hero-text {
+                font-size: 1.9rem;
+            }
+        }
+        @media (max-width: 480px) {
+            .hero-text {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- NAVBAR -->
+    <nav class="navbar-sticky shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold accent-text tracking-tight">
+                Ballpiie eyewear
+            </div>
+
+            <!-- Desktop menu -->
+            <ul class="hidden md:flex space-x-6 text-sm font-medium">
+                <li><a href="#home" class="hover:text-gray-600">Home</a></li>
+                <li><a href="#koleksi" class="hover:text-gray-600">Koleksi</a></li>
+                <li><a href="#kenapa" class="hover:text-gray-600">Kenapa Kami</a></li>
+                <li><a href="#cara-order" class="hover:text-gray-600">Cara Order</a></li>
+                <li><a href="#kontak" class="hover:text-gray-600">Kontak</a></li>
+            </ul>
+
+            <!-- Mobile button -->
+            <button class="md:hidden text-2xl" id="menu-btn" aria-label="Toggle menu">
+                ☰
+            </button>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-gray-100">
+            <div class="max-w-6xl mx-auto px-4 py-3 space-y-2 text-sm font-medium">
+                <a href="#home" class="block py-1">Home</a>
+                <a href="#koleksi" class="block py-1">Koleksi</a>
+                <a href="#kenapa" class="block py-1">Kenapa Kami</a>
+                <a href="#cara-order" class="block py-1">Cara Order</a>
+                <a href="#kontak" class="block py-1">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero-bg py-16 md:py-20">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+            <div class="md:w-1/2 fade-in">
+                <h1 class="hero-text text-3xl md:text-5xl font-bold mb-4 accent-text leading-tight">
+                    Ballpiie Eyewear – Kacamata Stylish Buat Sehari-hari
+                </h1>
+                <p class="text-gray-600 text-base md:text-lg mb-6">
+                    Kacamata kekinian yang nyaman dipakai harian. Cocok buat kerja, kuliah, dan main — biar look tetap rapi tanpa ribet.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="https://wa.me/628989667694" target="_blank" class="btn-primary text-sm md:text-base">
+                        Chat via WhatsApp
+                    </a>
+                    <!-- GANTI LINK INI DENGAN LINK TOKO SHOPEE ballpiie eyewear -->
+                    <a href="https://shopee.co.id" target="_blank" class="btn-secondary text-sm md:text-base">
+                        Belanja di Shopee
+                    </a>
+                </div>
+                <p class="text-xs text-gray-500 mt-3">
+                    *Tanya stok dulu via WhatsApp, lanjut checkout aman lewat Shopee.
+                </p>
+            </div>
+
+            <div class="md:w-1/2 fade-in">
+                <div class="bg-white rounded-2xl shadow-lg p-4 md:p-6">
+                    <!-- Placeholder gambar, GANTI dengan foto produk / model lu sendiri -->
+                    <img
+                        src="2127.jpg"
+                        alt="Kacamata Ballpiie Eyewear"
+                        class="w-full rounded-xl object-cover">
+                    <p class="text-xs text-gray-400 mt-2 text-center">
+                       B2127 Premium Frame stylish dengan bentuk klasik modern yang fleksibel dipakai harian. Ringan, kokoh, dan nyaman dipakai lama tanpa bikin telinga sakit. Cocok buat muka oval, bulat, dan agak kotak.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KOLEKSI PRODUK -->
+    <section id="koleksi" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center accent-text mb-3">Koleksi Kacamata</h2>
+            <p class="text-center text-gray-500 mb-10 text-sm md:text-base">
+                Beberapa model yang bisa kamu pilih. Harga boleh lu sesuaikan sendiri nanti.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 1 -->
+                <div class="bg-gray-50 p-5 rounded-xl shadow-sm card-hover fade-in">
+                    <img src="2127.jpg" class="w-full rounded-lg mb-4" alt="Classic Round">
+                    <h3 class="font-semibold text-lg mb-1">Wayfarer Classic B2127</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        Frame stylish dengan bentuk klasik modern yang fleksibel dipakai harian. Ringan, kokoh, dan nyaman dipakai lama tanpa bikin telinga sakit. Cocok buat muka oval, bulat, dan agak kotak.
+                    </p>
+                    <span class="inline-block bg-green-100 text-green-700 text-xs px-2 py-1 rounded-full mb-2">
+                        Best Seller
+                    </span>
+                    <p class="font-bold text-base mb-3">Mulai dari Rp59.900</p>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="https://wa.me/628989667694" target="_blank" class="btn-primary text-xs">
+                            Chat Tanya Stok
+                        </a>
+                        <a href="https://s.shopee.co.id/8V1LIbeT8F" target="_blank" class="btn-secondary text-xs">
+                            Lihat di Shopee
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="bg-gray-50 p-5 rounded-xl shadow-sm card-hover fade-in">
+                    <img src="B5004.jpg" class="w-full rounded-lg mb-4" alt="Square Premium">
+                    <h3 class="font-semibold text-lg mb-1">Polarized Classic Black B5004</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        Kacamata polarized premium untuk aktivitas outdoor dengan tampilan modern & elegan. Desain semi-rim yang rapi, ringan dipakai, dan stabil berkat nosepad adjustable.
+                    </p>
+                    <span class="inline-block bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded-full mb-2">
+                        Favorit
+                    </span>
+                    <p class="font-bold text-base mb-3">Mulai dari Rp46.999</p>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="https://wa.me/628989667694" target="_blank" class="btn-primary text-xs">
+                            Chat Tanya Stok
+                        </a>
+                        <a href="https://s.shopee.co.id/BMDNgZcy3" target="_blank" class="btn-secondary text-xs">
+                            Lihat di Shopee
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="bg-gray-50 p-5 rounded-xl shadow-sm card-hover fade-in">
+                    <img src="alloy.jpg" class="w-full rounded-lg mb-4" alt="Cat Eye">
+                    <h3 class="font-semibold text-lg mb-1">Alloy Series – Flex Lite</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        Frame metal premium dengan desain ringan dan fleksibel. Tampilan rapi untuk kerja atau kuliah, nyaman dipakai seharian berkat nosepad adjustable dan bobot yang ringan.
+                    </p>
+                    <span class="inline-block bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded-full mb-2">
+                        Baru
+                    </span>
+                    <p class="font-bold text-base mb-3">Mulai dari Rp75.200</p>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="https://wa.me/628989667694" target="_blank" class="btn-primary text-xs">
+                            Chat Tanya Stok
+                        </a>
+                        <a href="https://s.shopee.co.id/5L4JXi2d0L" target="_blank" class="btn-secondary text-xs">
+                            Lihat di Shopee
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="bg-gray-50 p-5 rounded-xl shadow-sm card-hover fade-in">
+                    <img src="75236.png" class="w-full rounded-lg mb-4" alt="Aviator">
+                    <h3 class="font-semibold text-lg mb-1">Urban Series – Hexa Lite B75236</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        Frame ringan dengan desain hexagon modern yang stylish namun tetap nyaman dipakai seharian. Tampilan minimalis cocok untuk aktivitas kerja, kuliah, maupun casual.
+                    </p>
+                    <span class="inline-block bg-green-100 text-green-700 text-xs px-2 py-1 rounded-full mb-2">
+                        Best Seller
+                    </span>
+                    <p class="font-bold text-base mb-3">Mulai dari Rp88.000</p>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="https://wa.me/628989667694" target="_blank" class="btn-primary text-xs">
+                            Chat Tanya Stok
+                        </a>
+                        <a href="https://s.shopee.co.id/1BEkcimdIB" target="_blank" class="btn-secondary text-xs">
+                            Lihat di Shopee
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="bg-gray-50 p-5 rounded-xl shadow-sm card-hover fade-in">
+                    <img src="B3008.jpg" class="w-full rounded-lg mb-4" alt="Wayfarer">
+                    <h3 class="font-semibold text-lg mb-1">Essential Series – Daily Round B3008</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        Frame ringan dengan desain rounded klasik yang nyaman dipakai seharian. Tampilan sederhana namun tetap rapi untuk kerja, sekolah, kuliah, maupun aktivitas harian.
+                    </p>
+                    <span class="inline-block bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded-full mb-2">
+                        Favorit
+                    </span>
+                    <p class="font-bold text-base mb-3">Mulai dari Rp29.610</p>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="https://wa.me/628989667694" target="_blank" class="btn-primary text-xs">
+                            Chat Tanya Stok
+                        </a>
+                        <a href="https://s.shopee.co.id/40Yw06BKsP" target="_blank" class="btn-secondary text-xs">
+                            Lihat di Shopee
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="bg-gray-50 p-5 rounded-xl shadow-sm card-hover fade-in">
+                    <img src="75239.png" class="w-full rounded-lg mb-4" alt="Round Thin">
+                    <h3 class="font-semibold text-lg mb-1"Wood Series – Classic B75239</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        Frame klasik dengan sentuhan kayu elegan pada tangkai, memberikan tampilan berkelas baik untuk formal maupun casual. Material ringan dan nyaman dipakai seharian.
+                    </p>
+                    <span class="inline-block bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded-full mb-2">
+                        Baru
+                    </span>
+                    <p class="font-bold text-base mb-3">Mulai dari Rp89.300</p>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="https://wa.me/628989667694" target="_blank" class="btn-primary text-xs">
+                            Chat Tanya Stok
+                        </a>
+                        <a href="https://s.shopee.co.id/8zxbxkTf8S" target="_blank" class="btn-secondary text-xs">
+                            Lihat di Shopee
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KENAPA HARUS BALLPIIE -->
+    <section id="kenapa" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center accent-text mb-8">Kenapa Harus Ballpiie Eyewear?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-5 rounded-xl shadow-sm text-center fade-in">
+                    <div class="text-3xl mb-2">🪶</div>
+                    <h3 class="font-semibold mb-1 text-sm md:text-base">Ringan & Nyaman</h3>
+                    <p class="text-gray-600 text-xs md:text-sm">
+                        Frame nggak bikin kuping pegal walau dipakai seharian.
+                    </p>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm text-center fade-in">
+                    <div class="text-3xl mb-2">📸</div>
+                    <h3 class="font-semibold mb-1 text-sm md:text-base">Desain Kekinian</h3>
+                    <p class="text-gray-600 text-xs md:text-sm">
+                        Model aman buat foto, kerja, nongkrong — tetap masuk di semua gaya.
+                    </p>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm text-center fade-in">
+                    <div class="text-3xl mb-2">💰</div>
+                    <h3 class="font-semibold mb-1 text-sm md:text-base">Harga Masuk Akal</h3>
+                    <p class="text-gray-600 text-xs md:text-sm">
+                        Range harga terjangkau, bisa upgrade look tanpa nguras dompet.
+                    </p>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm text-center fade-in">
+                    <div class="text-3xl mb-2">💬</div>
+                    <h3 class="font-semibold mb-1 text-sm md:text-base">Fast Response</h3>
+                    <p class="text-gray-600 text-xs md:text-sm">
+                        Bisa tanya dulu via WhatsApp sebelum fix order di Shopee.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARA ORDER -->
+    <section id="cara-order" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center accent-text mb-8">Cara Order</h2>
+            <div class="space-y-5 mb-8">
+                <div class="flex gap-4 fade-in">
+                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-gray-800 text-white text-sm font-semibold">1</div>
+                    <div>
+                        <h3 class="font-semibold text-base mb-1">Pilih model yang kamu suka</h3>
+                        <p class="text-gray-600 text-sm">
+                            Lihat koleksi di atas atau langsung tanya model via WhatsApp.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-4 fade-in">
+                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-gray-800 text-white text-sm font-semibold">2</div>
+                    <div>
+                        <h3 class="font-semibold text-base mb-1">Chat via WhatsApp</h3>
+                        <p class="text-gray-600 text-sm">
+                            Tanyakan stok, warna, detail ukuran, dan kebutuhan kamu.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-4 fade-in">
+                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-gray-800 text-white text-sm font-semibold">3</div>
+                    <div>
+                        <h3 class="font-semibold text-base mb-1">Checkout lewat Shopee</h3>
+                        <p class="text-gray-600 text-sm">
+                            Admin akan kirim link produk di Shopee supaya transaksi aman & terdata.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-4 fade-in">
+                    <div class="w-8 h-8 flex items-center justify-center rounded-full bg-gray-800 text-white text-sm font-semibold">4</div>
+                    <div>
+                        <h3 class="font-semibold text-base mb-1">Barang dikirim ke alamat kamu</h3>
+                        <p class="text-gray-600 text-sm">
+                            Tunggu paket sampai, lalu jangan lupa kasih review kalau cocok 🙌
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="https://wa.me/628989667694" target="_blank" class="btn-primary text-sm">
+                    Chat via WhatsApp
+                </a>
+                <a href="https://s.shopee.co.id/4focnuGfOn" target="_blank" class="btn-secondary text-sm">
+                    Belanja di Shopee
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center accent-text mb-8">Kata Mereka</h2>
+            <p class="text-center text-gray-500 text-xs mb-6">
+                Testimoni di bawah ini masih contoh. Ganti dengan testimoni real dari pelanggan kamu nanti.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-5 rounded-xl shadow-sm fade-in">
+                    <p class="text-sm text-gray-700 mb-3">
+                        “Framenya ringan banget, dipake dari pagi sampe malam masih nyaman. Recommended.”
+                    </p>
+                    <p class="text-xs font-semibold text-gray-600">– Rina</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm fade-in">
+                    <p class="text-sm text-gray-700 mb-3">
+                        “Harga segini dapet model sekeren ini, worth it sih. Pengiriman juga cepat.”
+                    </p>
+                    <p class="text-xs font-semibold text-gray-600">– Andi</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm fade-in">
+                    <p class="text-sm text-gray-700 mb-3">
+                        “Buat foto-foto cakep banget, gak keliatan murahan. Bakal repeat order lagi.”
+                    </p>
+                    <p class="text-xs font-semibold text-gray-600">– Salsa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center accent-text mb-8">Kontak & Sosial Media</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Info contact -->
+                <div class="space-y-3 text-sm md:text-base fade-in">
+                    <p class="text-gray-700">
+                        Punya pertanyaan soal model, stok, atau pengiriman? Silakan chat aja, santai.
+                    </p>
+                    <div>
+                        <p class="font-semibold text-gray-800 mb-1">WhatsApp</p>
+                        <p class="text-gray-700 text-sm">
+                            0898-9667-694<br>
+                            <a href="https://wa.me/628989667694" target="_blank" class="text-blue-600 text-xs underline">
+                                Klik di sini untuk chat langsung
+                            </a>
+                        </p>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-800 mb-1">Shopee</p>
+                        <p class="text-gray-700 text-sm">
+                            <!-- GANTI LINK INI DENGAN TOKO ballpiie eyewear -->
+                            <a href="https://shopee.co.id" target="_blank" class="text-blue-600 underline text-xs">
+                                Kunjungi toko ballpiie eyewear di Shopee
+                            </a>
+                        </p>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-800 mb-1">Instagram</p>
+                        <p class="text-gray-700 text-sm">
+                            @ballpiie.shop
+                            <!-- Ganti username ini kalau beda -->
+                        </p>
+                    </div>
+                    <p class="text-xs text-gray-500">
+                        Atau klik tombol WhatsApp mengambang di kanan bawah layar.
+                    </p>
+                </div>
+
+                <!-- Form ke WhatsApp -->
+                <div class="bg-gray-50 p-5 rounded-xl shadow-sm fade-in">
+                    <h3 class="font-semibold mb-3 text-base">Kirim Pesan Cepat</h3>
+                    <form id="wa-form" class="space-y-3 text-sm">
+                        <div>
+                            <label class="block mb-1">Nama</label>
+                            <input type="text" id="nama" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm" placeholder="Nama kamu">
+                        </div>
+                        <div>
+                            <label class="block mb-1">Nomor WhatsApp</label>
+                            <input type="text" id="no" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm" placeholder="08xxxxxxxxxx">
+                        </div>
+                        <div>
+                            <label class="block mb-1">Pesan</label>
+                            <textarea id="pesan" rows="4" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm" placeholder="Tulis pesan kamu di sini..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full text-sm text-center">
+                            Kirim via WhatsApp
+                        </button>
+                        <p class="text-[11px] text-gray-500 mt-1">
+                            Tombol ini akan membuka WhatsApp dengan isi pesan otomatis, kamu tinggal kirim.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLOATING WA BUTTON -->
+    <a href="https://wa.me/628989667694" target="_blank" class="floating-wa">
+        <div class="flex items-center gap-2 bg-green-500 text-white px-3 py-2 rounded-full shadow-lg text-xs md:text-sm">
+            <!-- Icon WA simple -->
+            <span class="text-lg">💬</span>
+            <span class="hidden sm:inline">Chat via WhatsApp</span>
+        </div>
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="py-5 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-gray-300">
+            <p>© <span id="year"></span> ballpiie eyewear. All rights reserved.</p>
+            <div class="flex gap-3">
+                <a href="https://wa.me/628989667694" target="_blank" class="hover:text-white">WhatsApp</a>
+                <a href="https://shopee.co.id" target="_blank" class="hover:text-white">Shopee</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+        // Tahun di footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId.length > 1) {
+                    e.preventDefault();
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        window.scrollTo({
+                            top: target.offsetTop - 70,
+                            behavior: 'smooth'
+                        });
+                    }
+                    // Tutup mobile menu setelah klik
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Fade-in on scroll
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Form kirim ke WA
+        const waForm = document.getElementById('wa-form');
+        if (waForm) {
+            waForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const nama = document.getElementById('nama').value.trim();
+                const no = document.getElementById('no').value.trim();
+                const pesan = document.getElementById('pesan').value.trim();
+
+                if (!nama || !no || !pesan) {
+                    alert('Isi dulu semua field (nama, nomor, dan pesan).');
+                    return;
+                }
+
+                const baseUrl = 'https://wa.me/628989667694';
+                const text = `Halo ballpiie eyewear,%0ASaya ${nama}.%0ANo WA: ${no}.%0A%0APesan:%0A${encodeURIComponent(pesan)}`;
+                const finalUrl = `${baseUrl}?text=${text}`;
+                window.open(finalUrl, '_blank');
+            });
+        }
+    </script>
+</body>
+</html>
